@@ -14,23 +14,25 @@ window.HR360_FORMS = {
   "minSecondsOnPage": 3,
   "options": {
     "services": [
-      "ATS-Friendly Resume Preparation",
-      "Academic Project Support",
-      "Seminar and Presentation Support",
-      "Assignment Support",
-      "Tuition and Learning Support",
-      "Courses",
+      "Professional Training",
+      "Corporate Training",
+      "Software Training",
+      "Soft Skills Development",
+      "Internship Programmes",
+      "Career Development",
+      "Academic and Research Workshops",
+      "Faculty and Student Development",
       "Something else"
     ],
     "courses": [
-      "HR Fundamentals",
+      "Human Resource Management",
+      "HR 360 - Future of Work",
+      "HR Analytics and Digital HR",
       "Recruitment and Talent Acquisition",
-      "Payroll and Compliance Basics",
-      "HR Analytics with Excel",
-      "Resume and Interview Skills",
-      "Campus-to-Career Starter"
+      "Compensation and Benefits",
+      "Business and Management Skills"
     ],
-    "roles": ["Student", "Fresher", "Working professional"]
+    "roles": ["Student", "Graduate", "Working Professional"]
   },
   "forms": {
     "enquiry": {

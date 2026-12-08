@@ -188,6 +188,11 @@ html:not(.js) .nav .btn{width:auto;margin-top:0}
 .steps{display:grid;gap:clamp(24px,3vw,36px);counter-reset:step}
 @media(min-width:720px){.steps--4{grid-template-columns:repeat(2,1fr)}.steps--3{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1040px){.steps--4{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:720px){.steps--5{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.steps--5{grid-template-columns:repeat(5,1fr)}}
+/* pill list (soft skills) */
+.pills{display:flex;flex-wrap:wrap;gap:12px}
+.pills li{border:2px solid currentColor;border-radius:999px;padding:10px 20px;font-weight:500}
 .step{display:grid;gap:14px;align-content:start}
 .step p{max-width:24rem}
 .steps--rule .step{border-top:1.5px solid var(--tint-strong);padding-top:24px}
@@ -238,6 +243,8 @@ html:not(.js) .nav .btn{width:auto;margin-top:0}
 .bullets{display:grid;gap:12px;align-content:start}
 .bullets li{display:grid;grid-template-columns:14px 1fr;gap:12px;align-items:start}
 .bullets li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--cobalt);margin-top:.5em}
+.on-cobalt .bullets li::before{background:var(--cream)}
+.on-cobalt .tile .bullets li::before,.on-cobalt .svc .bullets li::before{background:var(--cobalt)}
 .svc__form{border-top:1.5px solid var(--cobalt-20);padding-top:24px}
 @media(min-width:900px){.svc__form{border-top:0;padding-top:0;border-left:1.5px solid var(--cobalt-20);padding-left:48px}}
 .svc__form h4{font-family:var(--font-display);font-weight:600;font-size:1.125rem;margin-bottom:16px}
