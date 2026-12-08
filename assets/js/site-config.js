@@ -4,8 +4,8 @@
 window.HR360_SITE = {
   "siteName": "Humanize HR Academy",
   "email": "humanizehracademy360@gmail.com",
-  "phoneDisplay": "+91 00000 00000",
-  "whatsappNumber": "910000000000",
+  "phoneDisplay": "+91 6238 189 842",
+  "whatsappNumber": "916238189842",
   "whatsappPrefill": "Hello Humanize HR Academy, I would like to know more.",
-  "phoneIsPlaceholder": true
+  "phoneIsPlaceholder": false
 };
