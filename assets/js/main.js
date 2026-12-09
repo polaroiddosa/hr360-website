@@ -207,7 +207,7 @@
       return;
     }
     var type = formEl.getAttribute("data-type");
-    var heading = type === "registration" ? "Hello, I would like to register my interest in a course." : "Hello Humanize HR Academy by Ameena A, I have an enquiry.";
+    var heading = type === "registration" ? "Hello, I would like to register my interest in a course." : "Hello Humanize HR Academy by Ameena Riyas, I have an enquiry.";
 
     if (isPlaceholder(form)) {
       // Not connected to a Google Form yet: do not pretend. Hand the details to WhatsApp instead.
