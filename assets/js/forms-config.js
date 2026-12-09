@@ -36,26 +36,26 @@ window.HR360_FORMS = {
   },
   "forms": {
     "enquiry": {
-      "formId": "PLACEHOLDER_ENQUIRY_FORM_ID",
+      "formId": "1FAIpQLSc8sNFBljLnRbdo75NI56pEaioDpq-fSfzKZw3SeakvUwWQMA",
       "submitLabel": "Send enquiry",
       "fields": [
-        {"key": "name", "entry": "entry.PLACEHOLDER_ENQ_NAME", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
-        {"key": "phone", "entry": "entry.PLACEHOLDER_ENQ_PHONE", "label": "Phone or WhatsApp number", "type": "tel", "required": true, "autocomplete": "tel"},
-        {"key": "email", "entry": "entry.PLACEHOLDER_ENQ_EMAIL", "label": "Email", "type": "email", "required": false, "autocomplete": "email"},
-        {"key": "service", "entry": "entry.PLACEHOLDER_ENQ_SERVICE", "label": "Service of interest", "type": "select", "optionsFrom": "services", "required": true},
-        {"key": "message", "entry": "entry.PLACEHOLDER_ENQ_MESSAGE", "label": "Message", "type": "textarea", "required": false}
+        {"key": "name", "entry": "entry.510136135", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
+        {"key": "phone", "entry": "entry.139707397", "label": "Phone or WhatsApp number", "type": "tel", "required": true, "autocomplete": "tel"},
+        {"key": "email", "entry": "entry.939914416", "label": "Email", "type": "email", "required": false, "autocomplete": "email"},
+        {"key": "service", "entry": "entry.118457224", "label": "Service of interest", "type": "select", "optionsFrom": "services", "required": true},
+        {"key": "message", "entry": "entry.1833034445", "label": "Message", "type": "textarea", "required": false}
       ]
     },
     "registration": {
-      "formId": "PLACEHOLDER_REGISTRATION_FORM_ID",
+      "formId": "1FAIpQLSex7QuQXYs3OQ9yRxTi1Ab_ogiZsK6Z6fg5eBZ8UjsHBBy3Ag",
       "submitLabel": "Register interest",
       "fields": [
-        {"key": "name", "entry": "entry.PLACEHOLDER_REG_NAME", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
-        {"key": "phone", "entry": "entry.PLACEHOLDER_REG_PHONE", "label": "Phone or WhatsApp number", "type": "tel", "required": true, "autocomplete": "tel"},
-        {"key": "email", "entry": "entry.PLACEHOLDER_REG_EMAIL", "label": "Email", "type": "email", "required": true, "autocomplete": "email"},
-        {"key": "course", "entry": "entry.PLACEHOLDER_REG_COURSE", "label": "Course", "type": "select", "optionsFrom": "courses", "required": true},
-        {"key": "role", "entry": "entry.PLACEHOLDER_REG_ROLE", "label": "I am a", "type": "select", "optionsFrom": "roles", "required": true},
-        {"key": "message", "entry": "entry.PLACEHOLDER_REG_MESSAGE", "label": "Message", "type": "textarea", "required": false}
+        {"key": "name", "entry": "entry.1731412887", "label": "Full name", "type": "text", "required": true, "autocomplete": "name"},
+        {"key": "phone", "entry": "entry.46154309", "label": "Phone or WhatsApp number", "type": "tel", "required": true, "autocomplete": "tel"},
+        {"key": "email", "entry": "entry.593371219", "label": "Email", "type": "email", "required": true, "autocomplete": "email"},
+        {"key": "course", "entry": "entry.395679308", "label": "Course", "type": "select", "optionsFrom": "courses", "required": true},
+        {"key": "role", "entry": "entry.3178353", "label": "I am a", "type": "select", "optionsFrom": "roles", "required": true},
+        {"key": "message", "entry": "entry.109009061", "label": "Message", "type": "textarea", "required": false}
       ]
     }
   }
