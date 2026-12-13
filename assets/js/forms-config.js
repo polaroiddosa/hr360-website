@@ -30,7 +30,9 @@ window.HR360_FORMS = {
       "HR Analytics and Digital HR",
       "Recruitment and Talent Acquisition",
       "Compensation and Benefits",
-      "Business and Management Skills"
+      "Business and Management Skills",
+      "Payroll Management with Software",
+      "Labour Laws and Statutory Compliance"
     ],
     "roles": ["Student", "Graduate", "Working Professional"]
   },
