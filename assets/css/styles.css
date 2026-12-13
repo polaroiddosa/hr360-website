@@ -368,3 +368,12 @@ noscript .nojs{display:block;border:2px solid var(--cobalt);border-radius:14px;p
 .display--md{font-size:clamp(1.6rem,1rem + 2.4vw,2.75rem)}
 .display--lg{font-size:clamp(2rem,1rem + 4vw,4.25rem)}
 .h1--about{max-width:18ch}
+
+/* practical training cards */
+.trains{list-style:none;padding:0;margin:0 0 16px}
+.train{display:grid;grid-template-columns:96px 1fr;gap:16px;align-content:start;padding:16px}
+.train img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.train h3{font-size:1.125rem;margin:0 0 8px}
+.train h3 a{color:inherit}
+.train p{margin:0}
+@media(min-width:720px){.train{grid-template-columns:1fr}}
